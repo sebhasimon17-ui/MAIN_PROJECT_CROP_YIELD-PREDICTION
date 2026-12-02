@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Crop Yield Prediction</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f4f8f2;
+            color: #333;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 7%;
+            background: #1b5e20;
+        }
+
+        nav h2,
+        nav a {
+            color: white;
+        }
+
+        nav a {
+            margin-left: 22px;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 70px auto;
+            padding: 40px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 4px 15px #ddd;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+            color: #1b5e20;
+        }
+
+        p {
+            margin-bottom: 18px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 14px;
+                padding: 18px 22px;
+            }
+
+            nav a {
+                margin: 0 18px 0 0;
+            }
+
+            .container {
+                margin: 32px 16px;
+                padding: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>Crop Yield Prediction</h2>
+        <div>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>About Crop Yield Prediction</h1>
+        <p>
+            Crop Yield Prediction is a machine learning-based project designed
+            to estimate crop yield using agricultural parameters.
+        </p>
+        <p>
+            The system considers soil nutrients, soil moisture, temperature,
+            humidity, rainfall, sunlight, and other farming factors.
+        </p>
+        <p>
+            Select a crop and provide its growing conditions to receive a yield
+            estimate.
+        </p>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>For questions about this project, please contact your project administrator.</p>
+        </section>
+    </main>
+</body>
+</html>
